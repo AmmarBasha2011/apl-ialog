@@ -1,0 +1,20 @@
+{
+  "name": "ialog",
+  "package": "ialog",
+  "version": "1.0.0",
+  "title": "مكتبة ialog — مكتبة ialog للغة APL للغة APL",
+  "description": "مكتبة ialog للغة APL. كلمات عربية للغة APL تلف حزمة ialog.",
+  "entry": "ialog_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ialog"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ialog"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ialog"
+}
