@@ -3,7 +3,7 @@
  "package": "ialog",
  "version": "1.0.0",
  "title": "مكتبة ialog للغة APL",
- "description": "مكتبة ialog للغة APL. كلمات عربية للغة APL تلف حزمة ialog.",
+ "description": "تحليل السجلات بنماذج الذكاء الاصطناعي بأسماء عربية: قراءة السجل وإعداد المسار.",
  "entry": "ialog_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
